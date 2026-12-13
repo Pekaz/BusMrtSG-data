@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T16:00:09.422Z",
+  "generatedAt": "2026-12-13T16:00:08.810Z",
   "datasets": {
     "busStops": {
       "file": "bus-stops.json",
-      "bytes": 716896,
-      "sha256": "b14c99b5af6d1df0c32963c64e03e6200303dd7c0855a0d3f4d621072726dbb7",
-      "records": 5210
+      "bytes": 717032,
+      "sha256": "f288c52751555bf8b6f74e42a563f1b610ae63326828fad035ee143d3ec6ef24",
+      "records": 5212
     },
     "mrtExits": {
       "file": "mrt-exits.json",
@@ -35,7 +35,7 @@
     "trainSchedule": {
       "file": "train-schedule.json",
       "bytes": 7460746,
-      "sha256": "dda674771364e74468ce18351bf3e92679dcc6f5336001aaf01fa5d7e2d80b81",
+      "sha256": "98bdd7df83a31bcc0fb4997ccc79bc97c55f34799534eb854fe8edaaac3dffae",
       "records": 14648
     }
   }
