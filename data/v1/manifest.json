@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T16:00:45.974Z",
+  "generatedAt": "2026-12-25T16:01:41.963Z",
   "datasets": {
     "busStops": {
       "file": "bus-stops.json",
@@ -35,7 +35,7 @@
     "trainSchedule": {
       "file": "train-schedule.json",
       "bytes": 9928269,
-      "sha256": "7cd3517f6f5376ac9b3086a9887b58635a3c28ced9542deec7de9ba3993719a8",
+      "sha256": "a26a8c4546f3a94770facd5a64ec902188c404a24968b819234cf8705361d13f",
       "records": 18346
     }
   }
